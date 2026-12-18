@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AnimeAggregator.Core/AnimeAggregator.Core.csproj" />
+  <Project Path="AnimeAggregator.Tests/AnimeAggregator.Tests.csproj" />
+  <Project Path="AnimeAggregator/AnimeAggregator.csproj" />
+</Solution>
